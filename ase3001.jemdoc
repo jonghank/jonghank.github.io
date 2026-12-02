@@ -54,6 +54,7 @@
 . [https://nbviewer.org/urls/gist.githubusercontent.com/jonghank/7dc4176a19ea33bdf31813d02a474790/raw/9095cabe8f12d207741eabf2b63910348ada01f2/10_optimization_2025a.ipynb Optimization]
 . [https://nbviewer.org/urls/gist.githubusercontent.com/jonghank/595e383799257c34202eb7c7d293d415/raw/09dc0bf9fc3dad14f0dae1e6478e3eadaabd6356/14_machine_learning.ipynb Machine learning]
 . [https://nbviewer.org/urls/gist.githubusercontent.com/jonghank/6b49349db541666dee6466456d129d60/raw/6096231d2f41a1c5e80260a8c75aa85f503ad804/15_deep_learning_2025a.ipynb Deep learning]
+. [https://nbviewer.org/urls/gist.githubusercontent.com/jonghank/ac90bfa9121c81a40bbfa739969b0c22/raw/fe1314cfe64460fa586983cd5b271bfe669edbdb/16_post_training_deployment_2026a.ipynb Post-training and model deployment]
 #. Other high level languages (Polynomial fit [https://nbviewer.jupyter.org/gist/jonghank/8626d14bc5cdba949d7d7b2fdc019d87 in python], in julia([./ee370/files/Ex_Polynomial_fit_julia.html .html]/[./ee370/files/Ex_Polynomial_fit_julia.ipynb .ipynb]), [./ee370/files/Ex_Polynomial_fit_matlab.m in matlab], and the data file [./ee370/files/fit_data.csv fit_data.csv])
 
 == Assignments
@@ -72,6 +73,7 @@
 . [https://nbviewer.org/urls/gist.githubusercontent.com/jonghank/ebf9ac434904638bb8c21b0b03156967/raw/2e09acc6e6442664a1866ed7cd37ba4aa7d79e63/ase3001_exercises_optimal_planetary_landing_2026a.ipynb Optimal planetary landing] (due 11\/19)
 . [https://nbviewer.org/urls/gist.githubusercontent.com/jonghank/5d4337596d8977bbef000ce215b3e082/raw/5f98ed74cc2b2b538d1ebc96ad9e7e83e677d7cd/ase3001_exercises_edmdc_optimal_guidance_2026a.ipynb Extended dynamic mode decomposition] (due 11\/26) 
 . [https://nbviewer.org/urls/gist.githubusercontent.com/jonghank/5da9251b9ac22b22c294deadd81f26de/raw/9085ca5c8e1f066cfc1433480ed025214abfd938/ase3001_exercises_satellite_classification_2026a_rev1.ipynb Satellite classification] (due 12\/3)
+. [https://nbviewer.org/urls/gist.githubusercontent.com/jonghank/b46520954e2c393a86e487e191e37e96/raw/7d746b781c7322bd636ab7613d1e590dd5da3c7f/ase3001_exercises_landing_target_yolo_2026a.ipynb Landing target detection with YOLO] (due 12\/10)
 
 #. [https://nbviewer.org/gist/jonghank/b7afa53266cfeedb0e9f4e15ea3d3b7a Numerical simulation] (due 9\/17)
 #. [https://nbviewer.org/gist/jonghank/d76c348175c919025b200a4b9fef19a7 Image filtering] (due 9\/24)
